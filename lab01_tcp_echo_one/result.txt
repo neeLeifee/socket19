@@ -1,0 +1,23 @@
+user@user-VirtualBox:~$ cd socket/
+user@user-VirtualBox:~/socket$ ls
+lab01_tcp_echo_one       lab03_tcp_echo_timeouts  lab05_bank_json
+lab02_tcp_echo_reusable  lab04_pickle_and_udp
+user@user-VirtualBox:~/socket$ cd lab01_tcp_echo_one/
+user@user-VirtualBox:~/socket/lab01_tcp_echo_one$ python3 server.py 
+Сервер запущен на 127.0.0.1:9090, ожидание подключения...
+Подключился клиент ('127.0.0.1', 56162)
+Получено: Hello, server!
+Сервер завершил работу.
+user@user-VirtualBox:~/socket/lab01_tcp_echo_one$ 
+
+===============================================
+
+user@user-VirtualBox:~$ cd socket/
+user@user-VirtualBox:~/socket$ cd lab01_tcp_echo_one/
+user@user-VirtualBox:~/socket/lab01_tcp_echo_one$ python3 client.py 
+Отправлено: Hello, server!
+Получено от сервера: Hello, server!
+user@user-VirtualBox:~/socket/lab01_tcp_echo_one$ 
+
+
+

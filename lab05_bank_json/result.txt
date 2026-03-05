@@ -1,0 +1,24 @@
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp/udp$ cd ..
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp$ cd ..
+user@user-VirtualBox:~/socket$ cd lab05_bank_json/
+user@user-VirtualBox:~/socket/lab05_bank_json$ python3 server.py 
+Банковский JSON-сервер запущен на порту 9092
+Клиент ('127.0.0.1', 34902)
+Клиент ('127.0.0.1', 34906)
+Клиент ('127.0.0.1', 34922)
+Клиент ('127.0.0.1', 34934)
+
+================================
+
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp/udp$ cd ..
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp$ cd ..
+user@user-VirtualBox:~/socket$ cd lab05_bank_json/
+user@user-VirtualBox:~/socket/lab05_bank_json$ python3 client.py 
+Баланс: {'status': 'ok', 'balance': 1000.0}
+Пополнение 500: {'status': 'ok', 'balance': 1500.0}
+Снятие 200: {'status': 'ok', 'balance': 1300.0}
+Попытка снятия 2000: {'status': 'error', 'message': 'Insufficient funds'}
+user@user-VirtualBox:~/socket/lab05_bank_json$ 
+
+
+

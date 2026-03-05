@@ -1,0 +1,38 @@
+PICKLE:
+user@user-VirtualBox:~/socket/lab03_tcp_echo_timeouts$ cd ..
+user@user-VirtualBox:~/socket$ cd lab04_pickle_and_udp/
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp$ cd 
+pickle/ udp/    
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp$ cd pickle/
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp/pickle$ python3 server.py 
+Pickle-сервер запущен на порту 9090
+Подключение от ('127.0.0.1', 37154)
+
+=====================================
+
+user@user-VirtualBox:~/socket/lab03_tcp_echo_timeouts$ cd ..
+user@user-VirtualBox:~/socket$ cd lab04_pickle_and_udp/
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp$ cd pickle/
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp/pickle$ python3 client.py 
+Отправляем объект: {'name': 'test', 'value': 42, 'active': True}
+Получен модифицированный объект: {'name': 'test', 'value': 42, 'active': True, 'processed': True, 'server_time': '2026-03-05'}
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp/pickle$ 
+
+
+
+
+UDP:
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp/pickle$ cd ..
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp$ cd udp/
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp/udp$ python3 server.py 
+UDP-сервер слушает порт 9091
+Получено 13 байт от ('127.0.0.1', 43646): UDP echo test
+
+=======================
+
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp/pickle$ cd ..
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp$ cd udp/
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp/udp$ python3 client.py 
+Отправлено UDP: UDP echo test
+Получен ответ: UDP echo test от ('127.0.0.1', 9091)
+user@user-VirtualBox:~/socket/lab04_pickle_and_udp/udp$ 

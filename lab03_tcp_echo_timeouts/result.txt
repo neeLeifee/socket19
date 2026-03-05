@@ -1,0 +1,18 @@
+user@user-VirtualBox:~/socket/lab02_tcp_echo_reusable$ cd ..
+user@user-VirtualBox:~/socket$ cd lab03_tcp_echo_timeouts/
+user@user-VirtualBox:~/socket/lab03_tcp_echo_timeouts$ python3 server.py 
+Сервер с таймаутом 5 секунд запущен. Для выхода Ctrl+C
+Таймаут accept() — никто не подключился за 5 секунд, продолжаем слушать...
+Клиент ('127.0.0.1', 53634) подключился
+Получено: Hello with timeout
+Таймаут accept() — никто не подключился за 5 секунд, продолжаем слушать...
+Таймаут accept() — никто не подключился за 5 секунд, продолжаем слушать...
+
+===========================================
+
+user@user-VirtualBox:~/socket/lab02_tcp_echo_reusable$ cd ..
+user@user-VirtualBox:~/socket$ cd lab03_tcp_echo_timeouts/
+user@user-VirtualBox:~/socket/lab03_tcp_echo_timeouts$ python3 client.py 
+Отправлено: Hello with timeout
+Получено от сервера: Hello with timeout
+user@user-VirtualBox:~/socket/lab03_tcp_echo_timeouts$ 
